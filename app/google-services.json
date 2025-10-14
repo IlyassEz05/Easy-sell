@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550770980649",
+    "project_id": "ventefacile-49796",
+    "storage_bucket": "ventefacile-49796.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550770980649:android:ff7b426d7d58b08296e938",
+        "android_client_info": {
+          "package_name": "com.example.ventefacile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQkWKzvwge6LEQ3sCg4y7sWa7LiKtBh6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
